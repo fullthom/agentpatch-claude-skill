@@ -1,0 +1,12 @@
+{
+  "name": "agentpatch",
+  "version": "1.0.0",
+  "description": "Discover and use tools from the AgentPatch marketplace — image generation, web search, email, and more",
+  "author": {
+    "name": "AgentPatch",
+    "url": "https://agentpatch.ai"
+  },
+  "homepage": "https://agentpatch.ai",
+  "license": "MIT",
+  "keywords": ["agentpatch", "mcp", "tools", "marketplace"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "agentpatch",
+  "owner": {
+    "name": "AgentPatch",
+    "email": "hello@agentpatch.ai"
+  },
+  "metadata": {
+    "description": "Official AgentPatch plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "agentpatch",
+      "source": "./plugins/agentpatch",
+      "description": "Discover and use tools from the AgentPatch marketplace — image generation, web search, email, and more",
+      "version": "1.0.0",
+      "keywords": ["agentpatch", "mcp", "tools", "marketplace", "search", "email", "image-generation"]
+    }
+  ]
+}
