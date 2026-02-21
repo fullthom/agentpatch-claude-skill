@@ -1,37 +1,9 @@
 ---
-name: using-agentpatch
-description: Use when you need external tools or APIs at runtime — image generation, web search, email, Google Trends, Maps, YouTube transcripts, or any tool from the AgentPatch marketplace
+name: agentpatch
+description: AgentPatch is an open marketplace of tools that AI agents can discover and invoke at runtime via MCP. Use when you need external tools or APIs at runtime — image generation, web search, email, Google Trends, Maps, YouTube transcripts, or any tool from the AgentPatch marketplace. AgentPatch provides discoverability of tools and micropayments to providers.
 ---
 
 # Using AgentPatch
-
-AgentPatch is an open marketplace of tools that AI agents can discover and invoke at runtime via MCP.
-
-## Setup
-
-### 1. Get an API Key
-
-Sign up at https://agentpatch.ai and get your API key from the [Dashboard](https://agentpatch.ai/dashboard). New accounts receive free credits.
-
-### 2. Add the MCP Server
-
-```bash
-claude mcp add -s user --transport http agentpatch https://agentpatch.ai/mcp \
-  --header "Authorization: Bearer YOUR_API_KEY"
-```
-
-This adds AgentPatch globally (`-s user`) so it's available in all projects.
-
-### 3. Verify
-
-Restart Claude Code. You should now have these tools available:
-
-| Tool | Purpose |
-|------|---------|
-| `search_tools` | Find tools by keyword or browse all |
-| `get_tool_details` | Get a tool's input/output schema and pricing |
-| `invoke_tool` | Call a tool with input data |
-| `get_job_status` | Poll for async job results |
 
 ## Usage
 
@@ -79,3 +51,32 @@ Tools include image generation (Recraft), Google Search, Bing Search, Google New
 - Price per tool call varies (shown in search results)
 - Failed calls (5xx, timeout) are refunded automatically
 - Top up at https://agentpatch.ai/dashboard
+
+
+## Setup (only needs to be done once)
+
+Have the user follow these instructions. 
+
+### 1. Get an API Key
+
+Sign up at https://agentpatch.ai and get your API key from the [Dashboard](https://agentpatch.ai/dashboard). New accounts receive free credits.
+
+### 2. Add the MCP Server
+
+```bash
+claude mcp add -s user --transport http agentpatch https://agentpatch.ai/mcp \
+  --header "Authorization: Bearer YOUR_API_KEY"
+```
+
+This adds AgentPatch globally (`-s user`) so it's available in all projects.
+
+### 3. Verify
+
+Restart Claude Code. You should now have these tools available:
+
+| Tool | Purpose |
+|------|---------|
+| `search_tools` | Find tools by keyword or browse all |
+| `get_tool_details` | Get a tool's input/output schema and pricing |
+| `invoke_tool` | Call a tool with input data |
+| `get_job_status` | Poll for async job results |
