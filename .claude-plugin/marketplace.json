@@ -12,7 +12,7 @@
       "name": "agentpatch",
       "source": "./plugins/agentpatch",
       "description": "Discover and use tools from the AgentPatch marketplace — image generation, web search, email, and more",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "keywords": ["agentpatch", "mcp", "tools", "marketplace", "search", "email", "image-generation"]
     }
   ]

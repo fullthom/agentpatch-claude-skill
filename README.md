@@ -11,14 +11,14 @@ A [Claude Code plugin](https://docs.anthropic.com/en/docs/claude-code/plugins) f
 /plugin install agentpatch@agentpatch
 ```
 
-### 2. Add the MCP server
+### 2. Install the CLI
 
 ```bash
-claude mcp add -s user --transport http agentpatch https://agentpatch.ai/mcp \
-  --header "Authorization: Bearer YOUR_API_KEY"
+pip install agentpatch
+agentpatch config set-key
 ```
 
-Get your API key from the [AgentPatch Dashboard](https://agentpatch.ai/dashboard). New accounts receive free credits.
+Get your API key from the [AgentPatch Dashboard](https://agentpatch.ai/dashboard). New accounts receive 10,000 free credits.
 
 ### Manual install (alternative)
 
@@ -30,7 +30,7 @@ cp -r plugins/agentpatch/skills/using-agentpatch ~/.claude/skills/using-agentpat
 
 ## What's Included
 
-The `using-agentpatch` skill teaches Claude Code how to discover and invoke tools from the AgentPatch marketplace — image generation, web search, email, Google Trends, Maps, YouTube transcripts, and more.
+The `using-agentpatch` skill teaches Claude Code how to discover and invoke tools from the AgentPatch marketplace via the CLI — image generation, web search, email, Google Trends, Maps, YouTube transcripts, and more.
 
 ## Structure
 
